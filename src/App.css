@@ -1,0 +1,141 @@
+#root {
+  text-align: center;
+  width: 100%;
+  max-width: none;
+  margin: 0;
+  padding: 0;
+
+  overflow-x: hidden;
+}
+
+.logo {
+  height: 6em;
+  padding: 1.5em;
+  will-change: filter;
+  transition: filter 300ms;
+}
+.logo:hover {
+  filter: drop-shadow(0 0 2em #646cffaa);
+}
+.logo.react:hover {
+  filter: drop-shadow(0 0 2em #61dafbaa);
+}
+.title {
+  padding: 20px 0;
+  margin-bottom: 10px;
+  text-align: center;
+
+  font-size: 4.8rem;
+  font-weight: bold;
+  color: white;
+
+  text-shadow: 0 0 10px #58a6ff, 0 0 20px #58a6ff;
+  -webkit-text-stroke: 2px #58a6ff;
+}
+
+.search-form {
+  display: flex;
+  gap: 10px;
+  justify-content: center;
+  width: 50%;
+  max-width: 850px;
+  margin: 0 auto;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+}
+
+.search-input {
+  flex: 1;
+  padding: 10px;
+  font-size: 1.5rem;
+  border-radius: 10px;
+  border: 2px solid #ccc;
+}
+
+.search-button {
+  padding: 5px;
+  font-size: 1rem;
+  border-radius: 10px;
+  border: none;
+  color: rgb(84, 28, 195);
+  background: rgb(248, 247, 249);
+}
+
+@keyframes logo-spin {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  a:nth-of-type(2) .logo {
+    animation: logo-spin infinite 20s linear;
+  }
+}
+
+.card {
+  padding: 2em;
+}
+
+.read-the-docs {
+  color: #888;
+}
+
+html,
+body {
+  margin: 0;
+  padding: 0;
+  overflow-x: hidden;
+}
+
+@media (max-width: 900px) {
+  .search-input,
+  .search-button {
+    font-size: 1.3rem;
+    padding: 20px;
+  }
+}
+
+@media (max-width: 768px) {
+  .title {
+    font-size: 3.2rem;
+  }
+
+  .search-form {
+    width: 100%;
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .search-input {
+    padding: clamp(17px, 6vw, 17px);
+    font-size: clamp(0.9rem, 6vw, 1.2rem);
+  }
+  .search-button {
+    padding: clamp(10px, 3vw, 9px);
+    font-size: clamp(0.9rem, 4vw, 1.1rem);
+  }
+}
+
+@media (max-width: 600px) {
+  .title {
+    font-size: 3.2rem;
+  }
+
+  .search-form {
+    width: 100%;
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .search-input {
+    padding: clamp(10px, 4vw, 16px);
+    font-size: clamp(0.9rem, 4vw, 1.1rem);
+  }
+  .search-button {
+    padding: clamp(10px, 4vw, 9px);
+    font-size: clamp(0.9rem, 4vw, 1.1rem);
+  }
+}
